@@ -1,0 +1,5 @@
+{
+  "CFBundleDisplayName": "Turno Seguro",
+  "NSCameraUsageDescription": "Turno Seguro usa la cámara para fotografiar tu cuadrante y leer tus turnos.",
+  "NSPhotoLibraryUsageDescription": "Turno Seguro accede a tus fotos solo para que elijas la imagen de tu cuadrante."
+}

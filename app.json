@@ -1,0 +1,91 @@
+{
+  "expo": {
+    "name": "Turno Seguro",
+    "slug": "turno-seguro",
+    "scheme": "turnoseguro",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F7F8FA",
+    "ios": {
+      "bundleIdentifier": "es.turnoseguro.app",
+      "supportsTablet": false,
+      "usesAppleSignIn": true,
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "CFBundleDevelopmentRegion": "es"
+      }
+    },
+    "android": {
+      "package": "es.turnoseguro.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0B2545"
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.POST_NOTIFICATIONS"
+      ],
+      "blockedPermissions": [
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "locales": {
+      "es": "./assets/locales/es.json"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 160,
+          "backgroundColor": "#0B2545"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Turno Seguro usa la cámara para fotografiar tu cuadrante y leer tus turnos.",
+          "photosPermission": "Turno Seguro accede a tus fotos solo para que elijas la imagen de tu cuadrante.",
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#1A9E96"
+        }
+      ],
+      "expo-apple-authentication",
+      [
+        "@react-native-google-signin/google-signin",
+        {
+          "iosUrlScheme": "com.googleusercontent.apps.REEMPLAZAR_CON_IOS_CLIENT_ID"
+        }
+      ],
+      "@react-native-community/datetimepicker",
+      "expo-status-bar",
+      "expo-sharing",
+      "expo-web-browser",
+      "@sentry/react-native"
+    ],
+    "experiments": {
+      "typedRoutes": false
+    },
+    "extra": {
+      "eas": {
+        "projectId": "c1eeb520-dcbf-4cb4-a82d-ed281e6db466"
+      },
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      }
+    },
+    "owner": "arturoychristian"
+  }
+}

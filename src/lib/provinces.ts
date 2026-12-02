@@ -1,0 +1,63 @@
+// Provincias (código INE) y comunidad autónoma (ISO 3166-2) para cruzar festivos.
+export interface Province {
+  code: string;
+  name: string;
+  region: string;
+}
+
+export const PROVINCES: Province[] = [
+  { code: '01', name: 'Álava', region: 'ES-PV' },
+  { code: '02', name: 'Albacete', region: 'ES-CM' },
+  { code: '03', name: 'Alicante', region: 'ES-VC' },
+  { code: '04', name: 'Almería', region: 'ES-AN' },
+  { code: '33', name: 'Asturias', region: 'ES-AS' },
+  { code: '05', name: 'Ávila', region: 'ES-CL' },
+  { code: '06', name: 'Badajoz', region: 'ES-EX' },
+  { code: '07', name: 'Baleares', region: 'ES-IB' },
+  { code: '08', name: 'Barcelona', region: 'ES-CT' },
+  { code: '09', name: 'Burgos', region: 'ES-CL' },
+  { code: '10', name: 'Cáceres', region: 'ES-EX' },
+  { code: '11', name: 'Cádiz', region: 'ES-AN' },
+  { code: '39', name: 'Cantabria', region: 'ES-CB' },
+  { code: '12', name: 'Castellón', region: 'ES-VC' },
+  { code: '51', name: 'Ceuta', region: 'ES-CE' },
+  { code: '13', name: 'Ciudad Real', region: 'ES-CM' },
+  { code: '14', name: 'Córdoba', region: 'ES-AN' },
+  { code: '15', name: 'A Coruña', region: 'ES-GA' },
+  { code: '16', name: 'Cuenca', region: 'ES-CM' },
+  { code: '17', name: 'Girona', region: 'ES-CT' },
+  { code: '18', name: 'Granada', region: 'ES-AN' },
+  { code: '19', name: 'Guadalajara', region: 'ES-CM' },
+  { code: '20', name: 'Gipuzkoa', region: 'ES-PV' },
+  { code: '21', name: 'Huelva', region: 'ES-AN' },
+  { code: '22', name: 'Huesca', region: 'ES-AR' },
+  { code: '23', name: 'Jaén', region: 'ES-AN' },
+  { code: '24', name: 'León', region: 'ES-CL' },
+  { code: '25', name: 'Lleida', region: 'ES-CT' },
+  { code: '27', name: 'Lugo', region: 'ES-GA' },
+  { code: '28', name: 'Madrid', region: 'ES-MD' },
+  { code: '29', name: 'Málaga', region: 'ES-AN' },
+  { code: '52', name: 'Melilla', region: 'ES-ML' },
+  { code: '30', name: 'Murcia', region: 'ES-MC' },
+  { code: '31', name: 'Navarra', region: 'ES-NC' },
+  { code: '32', name: 'Ourense', region: 'ES-GA' },
+  { code: '34', name: 'Palencia', region: 'ES-CL' },
+  { code: '35', name: 'Las Palmas', region: 'ES-CN' },
+  { code: '36', name: 'Pontevedra', region: 'ES-GA' },
+  { code: '26', name: 'La Rioja', region: 'ES-RI' },
+  { code: '37', name: 'Salamanca', region: 'ES-CL' },
+  { code: '38', name: 'Santa Cruz de Tenerife', region: 'ES-CN' },
+  { code: '40', name: 'Segovia', region: 'ES-CL' },
+  { code: '41', name: 'Sevilla', region: 'ES-AN' },
+  { code: '42', name: 'Soria', region: 'ES-CL' },
+  { code: '43', name: 'Tarragona', region: 'ES-CT' },
+  { code: '44', name: 'Teruel', region: 'ES-AR' },
+  { code: '45', name: 'Toledo', region: 'ES-CM' },
+  { code: '46', name: 'Valencia', region: 'ES-VC' },
+  { code: '47', name: 'Valladolid', region: 'ES-CL' },
+  { code: '48', name: 'Bizkaia', region: 'ES-PV' },
+  { code: '49', name: 'Zamora', region: 'ES-CL' },
+  { code: '50', name: 'Zaragoza', region: 'ES-AR' },
+];
+
+export const provinceByCode = (code: string | null | undefined) => PROVINCES.find((p) => p.code === code);

@@ -1,0 +1,38 @@
+# Configuración parcial para `supabase` CLI. Ejecuta `supabase init` si falta el resto
+# y conserva estas secciones.
+project_id = "uwvekrkulahjnwphuuln"
+
+[auth]
+site_url = "turnoseguro://"
+additional_redirect_urls = ["turnoseguro://**", "exp://**"]
+enable_signup = true
+
+[auth.email]
+enable_confirmations = true
+
+[auth.external.apple]
+enabled = true
+client_id = "env(SUPABASE_AUTH_APPLE_CLIENT_ID)"
+secret = "env(SUPABASE_AUTH_APPLE_SECRET)"
+
+[auth.external.google]
+enabled = true
+client_id = "env(SUPABASE_AUTH_GOOGLE_CLIENT_ID)"
+secret = "env(SUPABASE_AUTH_GOOGLE_SECRET)"
+skip_nonce_check = true
+
+[functions.extract-schedule]
+verify_jwt = true
+
+[functions.confirm-upload]
+verify_jwt = true
+
+[functions.recalc-month]
+verify_jwt = true
+
+[functions.delete-account]
+verify_jwt = true
+
+# La llama pg_cron con x-cron-secret, sin JWT de usuario.
+[functions.notify-shifts]
+verify_jwt = false
