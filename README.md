@@ -33,6 +33,14 @@ supabase/
     delete-account/          Borrado real de cuenta y archivos
 ```
 
+## Flujo de trabajo (sin depender de ningún ordenador)
+
+- **El código vive en GitHub** (`gestionappvs-source/turnoseguro`, rama `main`).
+- **Cada push a `main`** lanza el workflow `.eas/workflows/publicar-actualizacion.yml`: Expo publica una actualización (EAS Update, canal `preview`) y las apps de prueba instaladas la descargan al abrirse.
+- **Compilar la app de pruebas** solo hace falta cuando cambian piezas nativas (módulos, permisos, icono) o la versión de `app.json`: en expo.dev → Workflows → «Compilar app de pruebas», o *Build from GitHub* con el perfil `preview`.
+- Las variables `EXPO_PUBLIC_*` están guardadas en Expo (Environment variables), no en el repositorio.
+- No hay `package-lock.json` en el repositorio: EAS instala las dependencias con `npm install` según los rangos de `package.json`.
+
 ## Puesta en marcha
 
 Requisitos: Node 22, cuenta de Expo, Supabase CLI.

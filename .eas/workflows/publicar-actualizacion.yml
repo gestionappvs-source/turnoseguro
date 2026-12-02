@@ -1,0 +1,16 @@
+# Cada cambio en main se publica como actualización para la app de pruebas (canal «preview»).
+# Las apps instaladas la descargan al abrirse. No hace falta compilar ni usar un ordenador.
+name: Publicar actualización de pruebas
+
+on:
+  push:
+    branches: ['main']
+
+jobs:
+  update:
+    name: Publicar en preview
+    type: update
+    environment: preview
+    params:
+      channel: preview
+      message: ${{ github.commit_message }}

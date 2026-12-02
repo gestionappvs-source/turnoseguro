@@ -12,3 +12,4 @@ supabase/.env
 *.mobileprovision
 expo-env.d.ts
 google-play-service-account.json
+package-lock.json

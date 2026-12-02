@@ -86,6 +86,14 @@
         }
       }
     },
-    "owner": "arturoychristian"
+    "owner": "arturoychristian",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/c1eeb520-dcbf-4cb4-a82d-ed281e6db466",
+      "checkAutomatically": "ON_LOAD",
+      "fallbackToCacheTimeout": 0
+    }
   }
 }

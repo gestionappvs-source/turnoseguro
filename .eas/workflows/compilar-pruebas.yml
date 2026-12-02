@@ -1,0 +1,14 @@
+# Compilación completa de la app de pruebas (Android + iOS). Se lanza a mano desde expo.dev
+# solo cuando cambian piezas nativas (módulos, permisos, icono) o la versión de la app.
+name: Compilar app de pruebas
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build_android:
+    name: Android (preview)
+    type: build
+    params:
+      platform: android
+      profile: preview
