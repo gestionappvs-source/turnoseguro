@@ -31,9 +31,6 @@
         "android.permission.RECORD_AUDIO"
       ]
     },
-    "locales": {
-      "es": "./assets/locales/es.json"
-    },
     "plugins": [
       "expo-router",
       "expo-font",
